@@ -44,7 +44,7 @@ nav.main .links a:hover{background:rgba(255,255,255,.12)}
 
 /* hero */
 .hero{
-  margin-top:-66px;padding:132px 0 0;color:#fff;text-align:center;position:relative;
+  margin-top:-100px;padding:166px 0 0;color:#fff;text-align:center;position:relative;
   background:
     radial-gradient(60% 45% at 50% 78%,rgba(106,128,255,.55),transparent 70%),
     linear-gradient(180deg,#080a14 0%,#0e1430 34%,#1b2a8f 62%,#2747ff 80%,#a8b6ff 92%,var(--paper) 100%);
@@ -248,7 +248,7 @@ h2{font-size:clamp(32px,4.4vw,52px);line-height:1.04;letter-spacing:-.038em;font
 .inc li{display:flex;gap:10px}
 .inc li:before{content:"✓";color:#9affcb;font-weight:700}
 .me{display:flex;gap:16px;align-items:center;margin-top:36px;padding:20px;border-radius:18px;background:var(--ink2);border:1px solid #2a3150}
-.me .av{width:58px;height:58px;border-radius:50%;background:linear-gradient(135deg,#2a3150,#3b4680);display:grid;place-items:center;font-weight:600;flex:none;border:2px solid #3b4470;object-fit:cover}
+.me .av{width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,#2a3150,#3b4680);display:grid;place-items:center;font-weight:600;flex:none;border:2px solid #3b4470;object-fit:cover}
 .me p{margin:0;font-size:15px;color:#d6dbf2}
 .me b{color:#fff;display:block;font-size:16px;margin-bottom:4px}
 @media(max-width:860px){.pgrid{grid-template-columns:1fr;gap:36px}}
