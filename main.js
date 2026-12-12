@@ -135,6 +135,11 @@
 
   // Scroll reveals: fade+rise on first-in-viewport. Kept only on the slider
   // frame, the bars box and the email card.
+  // Card groups rise in one after another (80 ms apart) as they scroll into view.
+  document.querySelectorAll('.fixes > .fix, .cols > .col, .steps > .step, .tiers > .tier').forEach(function (el) {
+    el.classList.add('rv');
+    el.style.transitionDelay = (Array.prototype.indexOf.call(el.parentElement.children, el) * 80) + 'ms';
+  });
   var revItems = document.querySelectorAll('.rv');
   if (reduce || !('IntersectionObserver' in window)) {
     revItems.forEach(function (el) { el.classList.add('in'); });
