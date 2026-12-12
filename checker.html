@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About InkfixAudit, our page checker &mdash; Inkfix</title>
+<meta name="description" content="How InkfixAudit loads your public pages: five pages, one page per second, robots.txt respected, no form submissions, ever.">
+<link rel="canonical" href="https://inkfix.app/checker.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Inkfix">
+<meta property="og:title" content="About InkfixAudit, our page checker &mdash; Inkfix">
+<meta property="og:description" content="How InkfixAudit loads your public pages: five pages, one page per second, robots.txt respected, no form submissions, ever.">
+<meta property="og:url" content="https://inkfix.app/checker.html">
+<meta property="og:image" content="https://inkfix.app/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0e19">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preload" as="font" type="font/woff2" href="fonts/Geist-Regular.woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="subpage">
+
+<nav class="main" aria-label="Main"><div class="bar">
+  <a class="logo" href="index.html" aria-label="Inkfix home"><img src="logo-mark.svg" alt="" width="24" height="24">Inkfix</a>
+  <div class="links">
+    <a href="index.html#how">How it works</a>
+    <a href="index.html#price">Price</a>
+    <a href="index.html#faq">Questions</a>
+  </div>
+  <a class="pill" href="index.html#top">Free preview</a>
+</div></nav>
+
+<header class="subhero">
+  <div class="wrap">
+    <h1>About InkfixAudit, our page checker</h1>
+    <p class="muted">What you&rsquo;ll see in your server logs if a store owner asks for a free preview.</p>
+  </div>
+</header>
+
+<main>
+  <div class="doc checker-doc">
+    <p>If you&rsquo;ve seen &ldquo;InkfixAudit&rdquo; in your server logs, that&rsquo;s our checker loading your pages. It only loads public pages, at most five per store, no more than one page per second. It respects robots.txt, never logs in and never fills in or submits a form.</p>
+
+    <h2>What it does</h2>
+    <ul>
+      <li>Fetches up to five public pages per store: typically your home page, a collection page and a product page, plus two others the owner or I pick.</li>
+      <li>Pauses at least one second between page loads on the same store.</li>
+      <li>Runs automated accessibility testing on each page in a real browser to measure contrast and look for unlabelled links.</li>
+      <li>Records the result in a short report that goes to the store owner by email.</li>
+    </ul>
+
+    <h2>What it doesn&rsquo;t do</h2>
+    <ul>
+      <li>It never signs in to your store.</li>
+      <li>It never fills in or submits any form.</li>
+      <li>It ignores pages blocked by your robots.txt.</li>
+      <li>It doesn&rsquo;t touch customer, cart or order data.</li>
+      <li>It doesn&rsquo;t change anything on your store.</li>
+    </ul>
+
+    <h2>User agent</h2>
+    <p>Requests include a <code>User-Agent</code> header that identifies the checker as <strong>InkfixAudit</strong>, with a link back to this page.</p>
+
+    <h2>How to have your site excluded</h2>
+    <p>If you&rsquo;d rather the checker not load your pages, email <a href="mailto:pious@inkfix.app?subject=Exclude%20my%20site">pious@inkfix.app</a> with your store address and I&rsquo;ll add it to the skip list the same day.</p>
+
+    <p>More about scope and limits lives on the <a href="terms.html">Terms, refunds and privacy</a> page.</p>
+  </div>
+</main>
+
+<footer><div class="wrap">
+  <span class="logo"><img src="logo-mark.svg" alt="" width="22" height="22">Inkfix</span>
+  <span>Run by Pious Bansal</span>
+  <a href="mailto:pious@inkfix.app">pious@inkfix.app</a>
+  <a href="index.html">Home</a>
+  <a href="terms.html">Terms, refunds and privacy</a>
+  <span>No cookies or tracking</span>
+</div></footer>
+
+</body>
+</html>
